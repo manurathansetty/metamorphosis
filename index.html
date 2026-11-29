@@ -112,9 +112,11 @@
               <div class="ledger__what">
                 <h3>Pageloop</h3>
                 <p class="ledger__role">Junior Software Developer · AI Agents</p>
-                <p>Production AI agents in <strong>PydanticAI</strong>: multi-step orchestration,
-                  structured tool-calling, third-party integrations, multimodal pipelines, and MCP
-                  tooling. Day to day that means fighting memory ceilings, token budgets, and OAuth.</p>
+                <p>Production AI agents in <strong>PydanticAI</strong> and LangGraph that read a team's Jira,
+                  Slack, Linear and GitHub and propose documentation changes for a person to review. I
+                  also built the MCP server that lets Claude Code and Cursor work on customer docs, and
+                  a dozen OAuth integrations. Day to day that means fighting memory ceilings, token
+                  budgets, and OAuth.</p>
               </div>
             </li>
             <li class="ledger__row reveal">
@@ -150,7 +152,20 @@
             <li class="project card--project reveal" data-cluster="0">
               <span class="project__idx" aria-hidden="true">01</span>
               <div class="project__body">
-                <p class="project__kicker mono">hobby · cluster 01</p>
+                <p class="project__kicker mono">open source · cluster 01</p>
+                <h3>Context Vault</h3>
+                <p class="project__desc">Durable, consent-first memory for coding agents. A Claude Code and
+                  Codex plugin that keeps decisions and session recaps as append-only Markdown in an
+                  Obsidian vault, shared through git, so each new agent session starts from an
+                  evidence-backed brief of the project.</p>
+                <p class="project__tech mono">Python · zero dependencies · 269 tests · MIT<a class="project__link" href="https://github.com/manurathansetty/context-vault" target="_blank" rel="noopener noreferrer">code ↗</a></p>
+              </div>
+            </li>
+
+            <li class="project card--project reveal" data-cluster="1">
+              <span class="project__idx" aria-hidden="true">02</span>
+              <div class="project__body">
+                <p class="project__kicker mono">hobby · cluster 02</p>
                 <h3>QA Command Center</h3>
                 <p class="project__desc">A self-improving QA dashboard for AI-generated content. It mines
                   review feedback, tunes its own prompt rules, and answers questions through a Claude
@@ -159,46 +174,10 @@
               </div>
             </li>
 
-            <li class="project card--project reveal" data-cluster="1">
-              <span class="project__idx" aria-hidden="true">02</span>
-              <div class="project__body">
-                <p class="project__kicker mono">ml research · cluster 02</p>
-                <h3>Math Village</h3>
-                <p class="project__desc">An adaptive learning engine for a rural-education math PWA.
-                  Bayesian Knowledge Tracing runs live; a TensorFlow.js LSTM (Deep Knowledge Tracing)
-                  sits behind a feature flag. Eight games and teacher dashboards on top.</p>
-                <p class="project__tech mono">TensorFlow.js · BKT / DKT · React<a class="project__link" href="https://github.com/KHAZI18/major_project" target="_blank" rel="noopener noreferrer">code ↗</a></p>
-              </div>
-            </li>
-
-            <li class="project card--project reveal" data-cluster="2">
+            <li class="project project--meta card--project reveal" data-cluster="2">
               <span class="project__idx" aria-hidden="true">03</span>
               <div class="project__body">
-                <p class="project__kicker mono">computer vision · cluster 03</p>
-                <h3>Wildlife Intrusion Detection</h3>
-                <p class="project__desc">Image processing and sensor triggers that detect animal
-                  intrusions in protected zones and push real-time alerts to a messaging app. Response
-                  time dropped from minutes to seconds.</p>
-                <p class="project__tech mono">Computer Vision · Python · IoT<a class="project__link" href="https://github.com/manurathansetty/Wildlife-Intrusion" target="_blank" rel="noopener noreferrer">code ↗</a></p>
-              </div>
-            </li>
-
-            <li class="project card--project reveal" data-cluster="3">
-              <span class="project__idx" aria-hidden="true">04</span>
-              <div class="project__body">
-                <p class="project__kicker mono">freelance · cluster 04</p>
-                <h3>Sanskaar Montessori</h3>
-                <p class="project__desc">A school's full web presence, designed and shipped solo.
-                  Serverless APIs on Vercel, a CMS the staff actually use, and a deploy pipeline that
-                  outlasts me.</p>
-                <p class="project__tech mono">React · Vercel · Serverless<a class="project__link" href="https://www.sanskaarmontessori.in" target="_blank" rel="noopener noreferrer">live ↗</a><a class="project__link" href="https://github.com/manurathansetty/sanskaar-montessori" target="_blank" rel="noopener noreferrer">code ↗</a></p>
-              </div>
-            </li>
-
-            <li class="project project--meta card--project reveal" data-cluster="4">
-              <span class="project__idx" aria-hidden="true">05</span>
-              <div class="project__body">
-                <p class="project__kicker mono">meta · cluster 05 · you are here</p>
+                <p class="project__kicker mono">meta · cluster 03 · you are here</p>
                 <h3>Metamorphosis</h3>
                 <p class="project__desc">The site you're reading. 60,000 GPU particles morph from brain to
                   neurons to globe to orbs to my name, all in one stateless vertex shader. Procedural

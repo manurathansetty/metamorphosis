@@ -31,7 +31,7 @@ leaves the screen — it *becomes* things as you scroll:
 | Hero | 🧠 an anatomical brain | twin hemispheres, noise-carved cortical folds, breathing |
 | About | a branching neuron tree | light pulses climb the dendrites, synapse tips bloom |
 | Experience | a globe | fbm landmasses, Bengaluru pulsing as a beacon |
-| Projects | five orbiting satellites | the active project's orb drifts forward and brightens |
+| Projects | three orbiting satellites | the active project's orb drifts forward and brightens |
 | Contact | **MANU** | the name assembles from rasterised letterforms |
 
 Between forms, every particle takes its own curl-noise path with a per-particle stagger —

@@ -2,7 +2,7 @@
  * Procedural point-cloud targets for the metamorphosis.
  * Every shape returns Float32Array(count * 4): xyz position + w meta.
  * Meta semantics: brain/neurons/name → brightness (1); globe → 0.35 sea,
- * 1 land, 2.5 Bengaluru pulse; satellites → cluster id 0..4.
+ * 1 land, 2.5 Bengaluru pulse; satellites → cluster id 0..2.
  */
 
 const TAU = Math.PI * 2;
@@ -149,11 +149,11 @@ export function globe(count: number): Float32Array {
   return out;
 }
 
-/* ── 3 · SATELLITES — five project orbs in a wide arc ───────────── */
+/* ── 3 · SATELLITES — three project orbs in a wide arc ───────────── */
 export function satellites(count: number): Float32Array {
   const out = new Float32Array(count * 4);
   const seed = { s: 777 };
-  const CLUSTERS = 5;
+  const CLUSTERS = 3;
   // arc across the upper half, mild depth variance
   const centers: Array<[number, number, number, number]> = [];
   for (let c = 0; c < CLUSTERS; c++) {
